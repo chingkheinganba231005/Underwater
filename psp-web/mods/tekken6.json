@@ -1,0 +1,3760 @@
+{
+ "source": "CWCheat Database Plus (github.com/Saramagrean/CWCheat-Database-Plus-), community codes collected from the PPSSPP forums and GameHacking.org",
+ "games": {
+  "NPJH50184": {
+   "id": "NPJH-50184",
+   "name": "Tekken 6 (PlayStation Store) [JP]",
+   "mods": [
+    {
+     "name": "Custom CPU Speed Freeze Fix",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030004 0x001C6274",
+      "0x201C6274 0x00000000",
+      "0x201CFE08 0x00000000",
+      "0x201D0054 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Custom CPU Speed Freeze No-Fix [Default]",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030000 0x001C6094",
+      "0x201C6274 0x10400004",
+      "0x201CFE08 0x1443FFF5",
+      "0x201D0054 0x1443FFF5"
+     ],
+     "required": false
+    },
+    {
+     "name": "30 FPS [Fixed]",
+     "category": "FPS",
+     "codes": [
+      "0xE0030064 0x001C239C",
+      "0xE002001E 0x103E4B40",
+      "0x203E4B40 0x0000001E",
+      "0x20022EE4 0x3D088889",
+      "0x20452890 0x00000002",
+      "0x20452890 0x00000000"
+     ],
+     "note": "Force FPS To Run At 30 FPS",
+     "required": false
+    },
+    {
+     "name": "30 FPS (Game Speed Mod)",
+     "category": "FPS",
+     "codes": [
+      "0x20452890 0x00000002",
+      "0x20407974 0x00001FF8",
+      "0x204082A4 0x00001FF8"
+     ],
+     "note": "Force FPS To Run At 30 FPS+Speed Mod 200%",
+     "required": false
+    },
+    {
+     "name": "1P HP Max",
+     "category": "General",
+     "codes": [
+      "0x00409042 0x000000FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "2P HP Inf.",
+     "category": "General",
+     "codes": [
+      "0x10409972 0x000000FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "2P One Hit Kill",
+     "category": "General",
+     "codes": [
+      "0x10409976 0x00000001"
+     ],
+     "required": false
+    }
+   ]
+  },
+  "ULES01376": {
+   "id": "ULES-01376",
+   "name": "Tekken 6 [EU]",
+   "mods": [
+    {
+     "name": "Custom CPU Speed Freeze Fix",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030004 0x001C6094",
+      "0x201C6094 0x00000000",
+      "0x201CFC28 0x00000000",
+      "0x201CFE74 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Custom CPU Speed Freeze No-Fix [Default]",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030000 0x001C6094",
+      "0x201C6094 0x10400004",
+      "0x201CFC28 0x1443FFF5",
+      "0x201CFE74 0x1443FFF5"
+     ],
+     "required": false
+    },
+    {
+     "name": "30 FPS (Game Speed Mod)",
+     "category": "FPS",
+     "codes": [
+      "0x20452890 0x00000002",
+      "0x20407974 0x00001FF8",
+      "0x204082A4 0x00001FF8"
+     ],
+     "note": "Force FPS To Run At 30 FPS+Speed Mod 200%",
+     "required": false
+    },
+    {
+     "name": "All Profile Items Unlocked",
+     "category": "General",
+     "codes": [
+      "0xB7800000 0x00000028",
+      "0x213E1828 0xFFFFFFFF",
+      "0x213E182C 0xFFFFFFFF",
+      "0x213E1830 0xFFFFFFFF",
+      "0x213E1834 0xFFFFFFFF",
+      "0x213E1838 0xFFFFFFFF",
+      "0xD3800000 0x00000020"
+     ],
+     "required": false
+    },
+    {
+     "name": "Infinite Time",
+     "category": "General",
+     "codes": [
+      "0xD0000003 0x10000053",
+      "0x6041B740 0x000000C0",
+      "0x00000001 0x09000000",
+      "0x6041B740 0x000000B0",
+      "0x00000001 0x06000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Instant Matches",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x000000B0",
+      "0x00000001 0x0C000000",
+      "0x6041B740 0x00000708",
+      "0x00000001 0x00000000",
+      "0x6041B740 0x00000001",
+      "0x00010001 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Max Gold",
+     "category": "General",
+     "codes": [
+      "0x213DFD6C 0x3B9AC9FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "Max/Infinite G",
+     "category": "General",
+     "codes": [
+      "0x213DFD6C 0x3B9AC9FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "Moves Modifier (P1) Off",
+     "category": "General",
+     "codes": [
+      "0x20001008 0x10000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Moves Modifier (P2) Off",
+     "category": "General",
+     "codes": [
+      "0x20001020 0x10000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Play As Azazel",
+     "category": "General",
+     "codes": [
+      "0xD0000000 0x10000053",
+      "0x104D409C 0x00000044"
+     ],
+     "required": false
+    },
+    {
+     "name": "Play As Azazel (2nd Costume)",
+     "category": "General",
+     "codes": [
+      "0xD0000000 0x10000053",
+      "0x104D409C 0x00000045"
+     ],
+     "required": false
+    },
+    {
+     "name": "Play As Kuma (Head Only)",
+     "category": "General",
+     "codes": [
+      "0xD0000000 0x10000053",
+      "0x104D409C 0x00000018"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Infinite Health",
+     "category": "General",
+     "codes": [
+      "0xD0800000 0x08C078C4",
+      "0xCD800000 0x08C078C0"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Infinite Health v2",
+     "category": "General",
+     "codes": [
+      "0x204078C0 0x00B40000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: No Health",
+     "category": "General",
+     "codes": [
+      "0x204078C0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: 1 Hit Kill",
+     "category": "General",
+     "codes": [
+      "0x804081F2 0x00000001",
+      "0x104081F2 0x00000001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Infinite Health",
+     "category": "General",
+     "codes": [
+      "0x204081F0 0x00B40000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: No Health",
+     "category": "General",
+     "codes": [
+      "0x204081F0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Quick Cash Gain",
+     "category": "General",
+     "codes": [
+      "0x20419B10 0x0001869F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: [@] Move Modifier Off",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001008 0x10000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: ???'s Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020029"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Alisa's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020028"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Anna's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020014"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Armor King's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Asuka's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020017"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Azazel's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020025"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Baek's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020019"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Bob's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020021"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Bruce's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020018"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Bryan's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Christie's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020008"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Devil Jin's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Dragunov's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Eddy's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020020"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Feng's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Ganryu's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020016"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Heihachi's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Howarang's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020006"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Jack-6's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020012"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Jin's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020009"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Julia's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Kazuya's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: King's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020003"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Kuma/Panda's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Lars's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020027"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Law's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Lee's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Lei's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001010 0x24020002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Leo's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020024"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Lili's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Marduk's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020011"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Miguel's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020023"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Nancy's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020026"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Nina's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020005"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Paul's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Raven's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Roger's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020013"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Steve's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020010"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Wang's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020015"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Xiaoyu's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020007"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Yoshimitsu's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020004"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1: Zafina's Moves",
+     "category": "Player 1: Move Mod",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020022"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: [@] Moves Modifier Off",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001020 0x10000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: ???'s Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020029"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Alisa's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020028"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Anna's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020014"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Armor King's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Asuka's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020017"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Azazel's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020025"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Baek's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020019"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Bob's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020021"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Bruce's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020018"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Bryan's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Christie's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020008"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Devil Jin's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Dragunov's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Eddy's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020020"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Feng's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Ganryu's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020016"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Heihachi's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Howarang's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020006"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Jack-6's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020012"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Jin's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020009"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Julia's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Kazuya's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: King's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020003"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Kuma/Panda's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Lars's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020027"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Law's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Lee's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Lei's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Leo's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020024"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Lili's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Marduk's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020011"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Miguel's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020023"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Nancy's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020026"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Nina's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020005"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Paul's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Raven's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Roger's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020013"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Steve's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020010"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Wang's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020015"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Xiaoyu's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020007"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Yoshimitsu's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020004"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 2: Zafina's Moves",
+     "category": "Player 2: Move Mod",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020022"
+     ],
+     "required": false
+    }
+   ]
+  },
+  "ULJS00224": {
+   "id": "ULJS-00224",
+   "name": "Tekken 6 [JP]",
+   "mods": [
+    {
+     "name": "Custom CPU Speed Freeze Fix",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030004 0x001C6094",
+      "0x201C6094 0x00000000",
+      "0x201CFC28 0x00000000",
+      "0x201CFE74 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Custom CPU Speed Freeze No-Fix [Default]",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030000 0x001C6094",
+      "0x201C6094 0x10400004",
+      "0x201CFC28 0x1443FFF5",
+      "0x201CFE74 0x1443FFF5"
+     ],
+     "required": false
+    },
+    {
+     "name": "30 FPS [Fixed]",
+     "category": "FPS",
+     "codes": [
+      "0xE0030064 0x001C239C",
+      "0xE002001E 0x103E4B40",
+      "0x203E4B40 0x0000001E",
+      "0x20022EE4 0x3D088889",
+      "0x20452890 0x00000002",
+      "0x20452890 0x00000000"
+     ],
+     "note": "Force FPS To Run At 30 FPS",
+     "required": false
+    },
+    {
+     "name": "30 FPS (Game Speed Mod)",
+     "category": "FPS",
+     "codes": [
+      "0x20452890 0x00000002",
+      "0x20407974 0x00001FF8",
+      "0x204082A4 0x00001FF8"
+     ],
+     "note": "Force FPS To Run At 30 FPS+Speed Mod 200%",
+     "required": false
+    },
+    {
+     "name": "Max HP",
+     "category": "General",
+     "codes": [
+      "0x00409042 0x000000B4"
+     ],
+     "required": false
+    },
+    {
+     "name": "Max RP",
+     "category": "General",
+     "codes": [
+      "0x00409050 0x00000005"
+     ],
+     "required": false
+    },
+    {
+     "name": "Gold Rush 99999G",
+     "category": "General",
+     "codes": [
+      "0x2041B290 0x00017AE7"
+     ],
+     "required": false
+    }
+   ]
+  },
+  "ULUS10466": {
+   "id": "ULUS-10466",
+   "name": "Tekken 6 [US]",
+   "mods": [
+    {
+     "name": "Custom CPU Speed Freeze Fix",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030004 0x001C6094",
+      "0x201C6094 0x00000000",
+      "0x201CFC28 0x00000000",
+      "0x201CFE74 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Custom CPU Speed Freeze No-Fix [Default]",
+     "category": "Game Fixes",
+     "codes": [
+      "0xE0030000 0x001C6094",
+      "0x201C6094 0x10400004",
+      "0x201CFC28 0x1443FFF5",
+      "0x201CFE74 0x1443FFF5"
+     ],
+     "required": false
+    },
+    {
+     "name": "30 FPS (Game Speed Mod)",
+     "category": "FPS",
+     "codes": [
+      "0x20452890 0x00000002",
+      "0x20407974 0x00001FF8",
+      "0x204082A4 0x00001FF8"
+     ],
+     "note": "Force FPS To Run At 30 FPS+Speed Mod 200%",
+     "required": false
+    },
+    {
+     "name": "[@] Must Be Always On!!!",
+     "category": "General",
+     "codes": [
+      "0x10158F18 0x00003F80",
+      "0x102660F0 0x00003F80"
+     ],
+     "required": true
+    },
+    {
+     "name": "Air Time +1f",
+     "category": "General",
+     "codes": [
+      "0xE0034000 0x304082D6",
+      "0xE002C000 0x204082D6",
+      "0x30300001 0x004082D6",
+      "0x104082A4 0x00001000",
+      "0xE002C000 0x304082D6",
+      "0x30400001 0x004082D6",
+      "0x104082A4 0x00001000",
+      "0x00000000 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "All Chars 9999 Wins (Tekken God Rank All Chars)",
+     "category": "General",
+     "codes": [
+      "0x013E1564 0x0000270F",
+      "0x013E1568 0x0000270F",
+      "0x013E156C 0x0000270F",
+      "0x013E1570 0x0000270F",
+      "0x013E1574 0x0000270F",
+      "0x013E1578 0x0000270F",
+      "0x013E157C 0x0000270F",
+      "0x013E1580 0x0000270F",
+      "0x013E1584 0x0000270F",
+      "0x013E1588 0x0000270F",
+      "0x013E158C 0x0000270F",
+      "0x013E1590 0x0000270F",
+      "0x013E1594 0x0000270F",
+      "0x013E1598 0x0000270F",
+      "0x013E159C 0x0000270F",
+      "0x013E15A0 0x0000270F",
+      "0x013E15A4 0x0000270F",
+      "0x013E15A8 0x0000270F",
+      "0x013E15AC 0x0000270F",
+      "0x013E15B0 0x0000270F",
+      "0x013E15B4 0x0000270F",
+      "0x013E15B8 0x0000270F",
+      "0x013E15BC 0x0000270F",
+      "0x013E15C0 0x0000270F",
+      "0x013E15C4 0x0000270F",
+      "0x013E15C8 0x0000270F",
+      "0x013E15CC 0x0000270F",
+      "0x013E15D0 0x0000270F",
+      "0x013E15D4 0x0000270F",
+      "0x013E15D8 0x0000270F",
+      "0x013E15DC 0x0000270F",
+      "0x013E15E0 0x0000270F",
+      "0x013E15E4 0x0000270F",
+      "0x013E15E8 0x0000270F",
+      "0x013E15EC 0x0000270F",
+      "0x013E15F0 0x0000270F",
+      "0x013E15F4 0x0000270F",
+      "0x013E15F8 0x0000270F",
+      "0x013E1604 0x0000270F",
+      "0x013E1608 0x0000270F",
+      "0x013E135C 0xFFFFFFFF",
+      "0x013E1360 0xFFFFFFFF",
+      "0x013E1364 0xFFFFFFFF",
+      "0x013E1368 0xFFFFFFFF",
+      "0x013E136C 0xFFFFFFFF",
+      "0x013E1370 0xFFFFFFFF",
+      "0x013E1374 0xFFFFFFFF",
+      "0x013E1378 0xFFFFFFFF",
+      "0x013E137C 0xFFFFFFFF",
+      "0x013E1380 0xFFFFFFFF",
+      "0x013E1384 0xFFFFFFFF",
+      "0x013E1388 0xFFFFFFFF"
+     ],
+     "required": false
+    },
+    {
+     "name": "Always Yellow Rage Enabaled",
+     "category": "General",
+     "codes": [
+      "0x20407C61 0x0000008D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Arena Mod",
+     "category": "General",
+     "codes": [
+      "0x1014E73C 0x00004040",
+      "0x1014D00C 0x00004020",
+      "0x1015350C 0x00003F83"
+     ],
+     "required": false
+    },
+    {
+     "name": "Arena Mode [Disable]",
+     "category": "General",
+     "codes": [
+      "0x1014E73C 0x00003F80",
+      "0x1015350C 0x00003F80",
+      "0x1014D00C 0x00003F80",
+      "0x1015350C 0x00003F80"
+     ],
+     "required": false
+    },
+    {
+     "name": "Arena Mode Special",
+     "category": "General",
+     "codes": [
+      "0x1014D00C 0x00004025",
+      "0x1015350C 0x00003F83",
+      "0x2056F294 0x3ECF0000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Arena Mode Special [Disable]",
+     "category": "General",
+     "codes": [
+      "0x1014E73C 0x00003F80",
+      "0x1015350C 0x00003F80",
+      "0x1014D00C 0x00003F80",
+      "0x1015350C 0x00003F80"
+     ],
+     "required": false
+    },
+    {
+     "name": "Background Modifier",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Background Modifier v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000001",
+      "0x00020001 0x000000C8"
+     ],
+     "note": "Edit More: Value 01-100 :p",
+     "required": false
+    },
+    {
+     "name": "Black Stage, No Graphics, Music From Stage",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000000F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Black Stage, No Graphics, Music From Stage v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000000F",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Black Stage, No Graphics, Music From Stage [Hidden Retreat]",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000018"
+     ],
+     "required": false
+    },
+    {
+     "name": "Black Stage, No Graphics, Music From Stage [Hidden Retreat] v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000018",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Campaign Simulator",
+     "category": "General",
+     "codes": [
+      "0x1014D00C 0x00004025",
+      "0x1015350C 0x00003F83",
+      "0x2056F294 0x3E5FB358"
+     ],
+     "required": false
+    },
+    {
+     "name": "Campaign Simulator [Disable]",
+     "category": "General",
+     "codes": [
+      "0x1014E73C 0x00003F80",
+      "0x1015350C 0x00003F80",
+      "0x1014D00C 0x00003F80",
+      "0x1015350C 0x00003F80"
+     ],
+     "required": false
+    },
+    {
+     "name": "Color Mod Players",
+     "category": "General",
+     "codes": [
+      "0x1039F8D6 0x0000XXXX"
+     ],
+     "note": "Edit First - XXXX",
+     "required": false
+    },
+    {
+     "name": "Color Mod Players [Off]",
+     "category": "General",
+     "codes": [
+      "0x1039F8D6 0x00003F80"
+     ],
+     "required": false
+    },
+    {
+     "name": "Copy Opponents Moves #1",
+     "category": "General",
+     "codes": [
+      "0x004078E1 0x00000088",
+      "0x004078E2 0x0000006A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Copy Opponents Moves #2",
+     "category": "General",
+     "codes": [
+      "0x004078E1 0x00000044",
+      "0x004078E2 0x00000075"
+     ],
+     "required": false
+    },
+    {
+     "name": "Dark Kombat",
+     "category": "General",
+     "codes": [
+      "0x102B0338 0x00003F90"
+     ],
+     "required": false
+    },
+    {
+     "name": "Dark Kombat [Off]",
+     "category": "General",
+     "codes": [
+      "0x102B0338 0x00003F80"
+     ],
+     "required": false
+    },
+    {
+     "name": "Disable Bloom",
+     "category": "General",
+     "codes": [
+      "0xE0010100 0x002456E0",
+      "0x202456E0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Fight Dark Azazel Final Boss (P1)",
+     "category": "General",
+     "codes": [
+      "0x603FDAF0 0x00000044",
+      "0x00020002 0x0000016C",
+      "0x200002D4 0x2000012C",
+      "0x00158F18 0x00001080",
+      "0x002660F0 0x00004040",
+      "0x004081E8 0x00000027"
+     ],
+     "required": false
+    },
+    {
+     "name": "Fight Dark Azazel Final Boss (P2)",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001F",
+      "0x00020002 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Gym",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000001C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Gym v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001C",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Hidden Retreat 2",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000001D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Hidden Retreat 2 v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001D",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Hit Anywhere",
+     "category": "General",
+     "codes": [
+      "0x200D8730 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Inf. Health",
+     "category": "General",
+     "codes": [
+      "0x004078C0 0x01000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Inf. HP",
+     "category": "General",
+     "codes": [
+      "0x004078C2 0x000000FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "Inf. Money",
+     "category": "General",
+     "codes": [
+      "0x013DFD6C 0x000FF000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Infinite Time",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x000017C0",
+      "0x00020003 0x000000B0"
+     ],
+     "required": false
+    },
+    {
+     "name": "Infinite Time v2",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000B0 0x000015BD"
+     ],
+     "required": false
+    },
+    {
+     "name": "Infinite Time v3",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x000015BD",
+      "0x00020001 0x000000B0"
+     ],
+     "required": false
+    },
+    {
+     "name": "Instant Kill",
+     "category": "General",
+     "codes": [
+      "0x204081F0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Instant Win",
+     "category": "General",
+     "codes": [
+      "0x004081F0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Instant Win Player 1",
+     "category": "General",
+     "codes": [
+      "0x204081F0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Main Character Azaze l",
+     "category": "General",
+     "codes": [
+      "0x013DFD69 0x00000044"
+     ],
+     "required": false
+    },
+    {
+     "name": "Main Character Nancy",
+     "category": "General",
+     "codes": [
+      "0x013DFD69 0x00000052"
+     ],
+     "required": false
+    },
+    {
+     "name": "Max Gold",
+     "category": "General",
+     "codes": [
+      "0x213DFD6C 0x05F5E0FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "Max Gold v2",
+     "category": "General",
+     "codes": [
+      "0x213DFD6C 0x3B9AC9FF"
+     ],
+     "required": false
+    },
+    {
+     "name": "No Camera Vibrations",
+     "category": "General",
+     "codes": [
+      "0x2056F4B4 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1: Control By CPU",
+     "category": "General",
+     "codes": [
+      "0x00407AD4 0x00000001"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1: Rage On",
+     "category": "General",
+     "codes": [
+      "0x204078C4 0x00140000",
+      "0xE0010010 0x004140B0",
+      "0x204078C0 0x00140000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2: No Aura",
+     "category": "General",
+     "codes": [
+      "0x2049D654 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2: No Resist [Press L+↓]",
+     "category": "General",
+     "codes": [
+      "0x20408670 0x00000000",
+      "0xD0000001 0x10000140",
+      "0x20408670 0x00000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2: Side",
+     "category": "General",
+     "codes": [
+      "0xE0080001 0x00407D40",
+      "0x20407860 0x40000000",
+      "0x20407868 0x40000000",
+      "0x2040786C 0x40000000",
+      "0x20408190 0x45000000",
+      "0x20408198 0x40000000",
+      "0x2040819C 0xC0000000",
+      "0x2056F238 0xC5000000",
+      "0x2056F270 0x3D000000",
+      "0x00000000 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Quick Cash Gain",
+     "category": "General",
+     "codes": [
+      "0x20419B10 0x0001869F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Rage All Open (1/3)",
+     "category": "General",
+     "codes": [
+      "0x213E1828 0x00FFFF00",
+      "0x213E1848 0x00FFFF00",
+      "0x213E1868 0x00FFFF00",
+      "0x213E1888 0x00FFFF00",
+      "0x213E18A8 0x00FFFF00",
+      "0x213E18C8 0x00FFFF00",
+      "0x213E18E8 0x00FFFF00",
+      "0x213E1908 0x00FFFF00",
+      "0x213E1928 0x00FFFF00",
+      "0x213E1948 0x00FFFF00",
+      "0x213E1968 0x00FFFF00",
+      "0x213E1988 0x00FFFF00",
+      "0x213E19A8 0x00FFFF00"
+     ],
+     "required": false
+    },
+    {
+     "name": "Rage All Open (2/3)",
+     "category": "General",
+     "codes": [
+      "0x213E19C8 0x00FFFF00",
+      "0x213E19E8 0x00FFFF00",
+      "0x213E1A08 0x00FFFF00",
+      "0x213E1A28 0x00FFFF00",
+      "0x213E1A48 0x00FFFF00",
+      "0x213E1A68 0x00FFFF00",
+      "0x213E1A88 0x00FFFF00",
+      "0x213E1AA8 0x00FFFF00",
+      "0x213E1AC8 0x00FFFF00",
+      "0x213E1AE8 0x00FFFF00",
+      "0x213E1B08 0x00FFFF00",
+      "0x213E1B28 0x00FFFF00",
+      "0x213E1B48 0x00FFFF00"
+     ],
+     "required": false
+    },
+    {
+     "name": "Rage All Open (3/3)",
+     "category": "General",
+     "codes": [
+      "0x213E1B68 0x00FFFF00",
+      "0x213E1B88 0x00FFFF00",
+      "0x213E1BA8 0x00FFFF00",
+      "0x213E1BC8 0x00FFFF00",
+      "0x213E1BE8 0x00FFFF00",
+      "0x213E1C08 0x00FFFF00",
+      "0x213E1C28 0x00FFFF00",
+      "0x213E1C48 0x00FFFF00",
+      "0x213E1C68 0x00FFFF00",
+      "0x213E1C88 0x00FFFF00",
+      "0x213E1CA8 0x00FFFF00",
+      "0x213E1CC8 0x00FFFF00",
+      "0x213E1CE8 0x00FFFF00",
+      "0x213E1D08 0x00FFFF00",
+      "0x213E1D28 0x00FFFF00"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Anger Of The Earth",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000013"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Anger Of The Earth v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000013",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Azazels's Chamber",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000000D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Azazels's Chamber v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000000D",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Cemetery",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000003"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Cemetery v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000003",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: City After Dark",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000004"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: City After Dark v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000004",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Electric Fountain",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000012"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Electric Fountain v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000012",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Fallen Colony",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000009"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Fallen Colony v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000009",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Fiesta Del Tomate",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000005"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Fiesta Del Tomate v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000005",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Gargoyle's Perch",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000000B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Gargoyle's Perch v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000000B",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Hidden Retreat",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000014"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Hidden Retreat v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000014",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: High Roller's Club",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: High Roller's Club v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000001",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Lightning Storm",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000010"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Lightning Storm v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000010",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Manji Valley",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000007"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Manji Valley v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000007",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Mystical Forest",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Mystical Forest v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000000",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Nancy-MI847J",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000000C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Nancy-MI847J v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000000C",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Noh Theater",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000008"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Noh Theater v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000008",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Practice Mode 1",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000001A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Practice Mode 1 v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001A",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Practice Mode 2",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000001B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Practice Mode 2 v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001B",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Rustic Asia",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000006"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Rustic Asia v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000006",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Temple",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000001F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Temple v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001F",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Temple Grounds",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Temple Grounds v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000002",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Tunnel Disaster",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x00000011"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Tunnel Disaster v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x00000011",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Urban War Zone",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000000A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Urban War Zone v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000000A",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Waterfall",
+     "category": "General",
+     "codes": [
+      "0xFFFFFFFF 0x0041B740",
+      "0x000000C8 0x0000001E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stage Change: Waterfall v2",
+     "category": "General",
+     "codes": [
+      "0x6041B740 0x0000001E",
+      "0x00020001 0x000000C8"
+     ],
+     "required": false
+    },
+    {
+     "name": "Stop Timer At 60",
+     "category": "General",
+     "codes": [
+      "0x208FBE4C 0x00000E11"
+     ],
+     "required": false
+    },
+    {
+     "name": "T-X Code [Press L]",
+     "category": "General",
+     "codes": [
+      "0xE0010875 0x00408212",
+      "0x2056F1E8 0x0000001A",
+      "0xE001086A 0x00408212",
+      "0x2056F1E8 0x0000001B",
+      "0xE0100010 0x20407CA0",
+      "0xD0000002 0x10000100",
+      "0xE002001A 0x0056F1E8",
+      "0xE001086A 0x00407962",
+      "0x204078E0 0x08754400",
+      "0xD0000002 0x30000100",
+      "0xE002001A 0x0056F1E8",
+      "0xE0010875 0x00407962",
+      "0x204078E0 0x086A8800",
+      "0xD0000002 0x10000100",
+      "0xE002001B 0x0056F1E8",
+      "0xE0010875 0x00407962",
+      "0x204078E0 0x086A8800",
+      "0xD0000002 0x30000100",
+      "0xE002001B 0x0056F1E8",
+      "0xE001086A 0x00407962",
+      "0x204078E0 0x08754400",
+      "0x00000000 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Fly",
+     "category": "Player Mod",
+     "codes": [
+      "0x10408102 0x000040A0"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Fly [Off]",
+     "category": "Player Mod",
+     "codes": [
+      "0x10408102 0x00003F80"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Infinite Health",
+     "category": "Player Mod",
+     "codes": [
+      "0x204078C0 0x00B40000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - No Health",
+     "category": "Player Mod",
+     "codes": [
+      "0x204078C0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Play As Azazel (P1 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000044",
+      "0x00020002 0x00000168",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Play As Azazel (P2 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000044",
+      "0x00020002 0x00000168",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Play As Nancy (P1 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000052",
+      "0x00020002 0x00000168",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P1 - Play As Nancy (P2 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000053",
+      "0x00020002 0x00000168",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2 - Infinite Health",
+     "category": "Player Mod",
+     "codes": [
+      "0x204081F0 0x00B40000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2 - No Health",
+     "category": "Player Mod",
+     "codes": [
+      "0x204081F0 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2 - Play As Azazel (P1 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000044",
+      "0x00020002 0x0000016C",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2 - Play As Azazel (P2 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000045",
+      "0x00020002 0x0000016C",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2 - Play As Nancy (P1 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000052",
+      "0x00020002 0x0000016C",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "P2 - Play As Nancy (P2 Skin)",
+     "category": "Player Mod",
+     "codes": [
+      "0x603FDAF0 0x00000053",
+      "0x00020002 0x0000016C",
+      "0x200002D4 0x2000012C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Player 1 Untouchable",
+     "category": "Player Mod",
+     "codes": [
+      "0x00408338 0x00000000"
+     ],
+     "required": false
+    },
+    {
+     "name": "???'s Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020020"
+     ],
+     "required": false
+    },
+    {
+     "name": "Alisa's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020029"
+     ],
+     "required": false
+    },
+    {
+     "name": "Anna's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020014"
+     ],
+     "required": false
+    },
+    {
+     "name": "Armor King's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Asuka's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020017"
+     ],
+     "required": false
+    },
+    {
+     "name": "Azazel's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020026"
+     ],
+     "required": false
+    },
+    {
+     "name": "Baek's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020019"
+     ],
+     "required": false
+    },
+    {
+     "name": "Bob's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020022"
+     ],
+     "required": false
+    },
+    {
+     "name": "Bruce's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020018"
+     ],
+     "required": false
+    },
+    {
+     "name": "Bryan's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Christie's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020008"
+     ],
+     "required": false
+    },
+    {
+     "name": "Devil Jin's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Dragunov's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Eddy's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020021"
+     ],
+     "required": false
+    },
+    {
+     "name": "Feng's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Ganryu's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020016"
+     ],
+     "required": false
+    },
+    {
+     "name": "Heihachi's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Howarang's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020006"
+     ],
+     "required": false
+    },
+    {
+     "name": "Jack-6's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020012"
+     ],
+     "required": false
+    },
+    {
+     "name": "Jin's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020009"
+     ],
+     "required": false
+    },
+    {
+     "name": "Julia's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Kazuya's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000E"
+     ],
+     "required": false
+    },
+    {
+     "name": "King's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020003"
+     ],
+     "required": false
+    },
+    {
+     "name": "Kuma/Panda's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lars's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020028"
+     ],
+     "required": false
+    },
+    {
+     "name": "Law's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lee's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402000F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lei's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Leo's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020025"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lili's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Marduk's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020011"
+     ],
+     "required": false
+    },
+    {
+     "name": "Miguel's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020024"
+     ],
+     "required": false
+    },
+    {
+     "name": "Nancy's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020027"
+     ],
+     "required": false
+    },
+    {
+     "name": "Nina's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020005"
+     ],
+     "required": false
+    },
+    {
+     "name": "Paul's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Raven's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x2402001B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Roger's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020013"
+     ],
+     "required": false
+    },
+    {
+     "name": "Steve's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020010"
+     ],
+     "required": false
+    },
+    {
+     "name": "Wang's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020015"
+     ],
+     "required": false
+    },
+    {
+     "name": "Xiaoyu's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020007"
+     ],
+     "required": false
+    },
+    {
+     "name": "Yoshimitsu's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020004"
+     ],
+     "required": false
+    },
+    {
+     "name": "Zafina's Moves",
+     "category": "Player 1: Move Modifier",
+     "codes": [
+      "0x20001000 0x3C0108CC",
+      "0x20001004 0x34210E00",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001008 0x14320002",
+      "0x20001010 0x24020023"
+     ],
+     "required": false
+    },
+    {
+     "name": "[@] Moves Modifier Off",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001020 0x10000002"
+     ],
+     "required": false
+    },
+    {
+     "name": "???'s Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020020"
+     ],
+     "required": false
+    },
+    {
+     "name": "Alisa's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020029"
+     ],
+     "required": false
+    },
+    {
+     "name": "Anna's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020014"
+     ],
+     "required": false
+    },
+    {
+     "name": "Armor King's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Asuka's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020017"
+     ],
+     "required": false
+    },
+    {
+     "name": "Azazel's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020026"
+     ],
+     "required": false
+    },
+    {
+     "name": "Baek's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020019"
+     ],
+     "required": false
+    },
+    {
+     "name": "Bob's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020022"
+     ],
+     "required": false
+    },
+    {
+     "name": "Bruce's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020018"
+     ],
+     "required": false
+    },
+    {
+     "name": "Bryan's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Christie's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020008"
+     ],
+     "required": false
+    },
+    {
+     "name": "Devil Jin's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Dragunov's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Eddy's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020021"
+     ],
+     "required": false
+    },
+    {
+     "name": "Feng's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001C"
+     ],
+     "required": false
+    },
+    {
+     "name": "Ganryu's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020016"
+     ],
+     "required": false
+    },
+    {
+     "name": "Heihachi's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000D"
+     ],
+     "required": false
+    },
+    {
+     "name": "Howarang's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020006"
+     ],
+     "required": false
+    },
+    {
+     "name": "Jack-6's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020012"
+     ],
+     "required": false
+    },
+    {
+     "name": "Jin's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020009"
+     ],
+     "required": false
+    },
+    {
+     "name": "Julia's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000A"
+     ],
+     "required": false
+    },
+    {
+     "name": "Kazuya's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000E"
+     ],
+     "required": false
+    },
+    {
+     "name": "King's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020003"
+     ],
+     "required": false
+    },
+    {
+     "name": "Kuma/Panda's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lars's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020028"
+     ],
+     "required": false
+    },
+    {
+     "name": "Law's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020001"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lee's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402000F"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lei's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020002"
+     ],
+     "required": false
+    },
+    {
+     "name": "Leo's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020025"
+     ],
+     "required": false
+    },
+    {
+     "name": "Lili's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001E"
+     ],
+     "required": false
+    },
+    {
+     "name": "Marduk's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020011"
+     ],
+     "required": false
+    },
+    {
+     "name": "Miguel's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020024"
+     ],
+     "required": false
+    },
+    {
+     "name": "Nancy's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020027"
+     ],
+     "required": false
+    },
+    {
+     "name": "Nina's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020005"
+     ],
+     "required": false
+    },
+    {
+     "name": "Paul's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020000"
+     ],
+     "required": false
+    },
+    {
+     "name": "Raven's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x2402001B"
+     ],
+     "required": false
+    },
+    {
+     "name": "Roger's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020013"
+     ],
+     "required": false
+    },
+    {
+     "name": "Steve's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020010"
+     ],
+     "required": false
+    },
+    {
+     "name": "Wang's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020015"
+     ],
+     "required": false
+    },
+    {
+     "name": "Xiaoyu's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020007"
+     ],
+     "required": false
+    },
+    {
+     "name": "Yoshimitsu's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020004"
+     ],
+     "required": false
+    },
+    {
+     "name": "Zafina's Moves",
+     "category": "Player 2: Move Modifier",
+     "codes": [
+      "0x20001018 0x3C0108C9",
+      "0x2000101C 0x3421F0C0",
+      "0x20001038 0x03E00008",
+      "0x20134F28 0x0A200400",
+      "0x20001020 0x14320002",
+      "0x20001028 0x24020023"
+     ],
+     "required": false
+    }
+   ]
+  }
+ }
+}

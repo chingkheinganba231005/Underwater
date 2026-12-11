@@ -11,19 +11,31 @@
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 15px/1.5 system-ui, sans-serif; background: #0b1220; color: #dbe4f0; }
-  #picker { max-width: 560px; margin: 12vh auto; padding: 24px; }
+  .panel { max-width: 720px; margin: 8vh auto; padding: 24px; }
   h1 { font-size: 22px; margin: 0 0 8px; }
-  p { color: #9fb0c6; margin: 0 0 16px; }
+  h2 { font-size: 15px; margin: 18px 0 6px; color: #9fc1ff; }
+  p, .muted { color: #9fb0c6; margin: 0 0 16px; }
   label.drop { display: block; border: 2px dashed #3a4a63; border-radius: 10px; padding: 40px 16px;
                text-align: center; cursor: pointer; }
   label.drop:hover, label.drop.over { border-color: #6ea8fe; background: #111b2e; }
   input[type=file] { display: none; }
   #err { color: #ff8a8a; margin-top: 16px; white-space: pre-wrap; }
   #game { width: 100vw; height: 100vh; }
+  .bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+  input[type=search], select, textarea { background: #111b2e; color: inherit; border: 1px solid #3a4a63;
+               border-radius: 6px; padding: 6px 8px; font: inherit; }
+  input[type=search] { flex: 1; min-width: 180px; }
+  textarea { width: 100%; box-sizing: border-box; min-height: 70px; font-family: ui-monospace, monospace; font-size: 13px; }
+  #mods { max-height: 46vh; overflow: auto; border: 1px solid #23324a; border-radius: 8px; padding: 4px 12px 12px; }
+  .mod { display: flex; gap: 8px; padding: 3px 0; cursor: pointer; }
+  .mod small { color: #8193ab; }
+  .req { color: #ffcf6e; font-size: 12px; }
+  button { background: #2f6fde; color: #fff; border: 0; border-radius: 8px; padding: 10px 18px; font: inherit; cursor: pointer; }
+  button.ghost { background: #1c2a42; }
 </style>
 </head>
 <body>
-<div id="picker">
+<div class="panel" id="picker">
   <h1>Run a PSP game in your browser</h1>
   <p>Choose your own <b>.iso</b>, <b>.cso</b> or <b>.pbp</b> file. It is read from your disk and
      never uploaded anywhere. Desktop Chrome or Edge works best.</p>
@@ -32,15 +44,119 @@
   </label>
   <div id="err"></div>
 </div>
+
+<div class="panel" id="modpanel" hidden>
+  <h1 id="gametitle">Mods</h1>
+  <p id="gameinfo" class="muted"></p>
+  <div class="bar">
+    <label>Game version
+      <select id="version"></select>
+    </label>
+    <input type="search" id="search" placeholder="Search mods (health, stage, Azazel…)">
+    <button class="ghost" id="none">Clear</button>
+  </div>
+  <div id="mods"></div>
+  <h2>Your own codes</h2>
+  <p class="muted" style="margin-bottom:6px">One CWCheat line per row, like <code>0x20452890 0x00000002</code>
+     (the <code>_L</code> at the start is optional). Lines starting with <code>#</code> start a new named mod.</p>
+  <textarea id="custom" placeholder="# My mod&#10;0x20452890 0x00000002"></textarea>
+  <p class="muted" style="margin-top:8px">You can switch any of these on or off during play from the emulator's
+     <b>Cheats</b> menu (bottom bar), and add more codes there.</p>
+  <button id="go">Start game</button>
+  <p class="muted" id="credit" style="margin-top:16px;font-size:12px"></p>
+</div>
+
 <div id="game" hidden></div>
 <script>
-const err = document.getElementById('err');
+const $ = id => document.getElementById(id);
+const err = $('err');
+let gameFile = null, modDb = null;
+
 if (!window.crossOriginIsolated && !navigator.serviceWorker) {
   err.textContent = 'This page must be served over http://localhost or https:// (not opened as a file), ' +
                     'because the emulator needs threads.';
 }
 
-function start(file) {
+// ---- Read the game ID (e.g. ULUS10466) straight from the ISO ----
+async function readBytes(file, offset, length) {
+  return new Uint8Array(await file.slice(offset, offset + length).arrayBuffer());
+}
+async function readGameId(file) {
+  if (!/\.iso$/i.test(file.name)) return null;
+  const S = 2048;
+  const pvd = await readBytes(file, 16 * S, S);
+  if (String.fromCharCode(...pvd.slice(1, 6)) !== 'CD001') return null;
+  const dv = new DataView(pvd.buffer);
+  const rootLba = dv.getUint32(156 + 2, true), rootSize = dv.getUint32(156 + 10, true);
+  const dir = await readBytes(file, rootLba * S, rootSize);
+  for (let i = 0; i < dir.length;) {
+    const len = dir[i];
+    if (!len) { i = (Math.floor(i / S) + 1) * S; continue; }
+    const nameLen = dir[i + 32];
+    const name = String.fromCharCode(...dir.slice(i + 33, i + 33 + nameLen)).split(';')[0];
+    if (name.toUpperCase() === 'UMD_DATA.BIN') {
+      const rv = new DataView(dir.buffer, i);
+      const head = await readBytes(file, rv.getUint32(2, true) * S, 16);
+      return String.fromCharCode(...head).split('|')[0].replace('-', '');  // "ULUS-10466" -> "ULUS10466"
+    }
+    i += len;
+  }
+  return null;
+}
+
+// ---- Mod menu ----
+async function loadModDb() {
+  const index = await (await fetch('mods/index.json')).json();
+  const db = { games: {}, credits: [] };
+  for (const f of index.files) {
+    const d = await (await fetch('mods/' + f)).json();
+    Object.assign(db.games, d.games);
+    db.credits.push(d.source);
+  }
+  return db;
+}
+
+function renderMods() {
+  const g = modDb.games[$('version').value];
+  const q = $('search').value.trim().toLowerCase();
+  const box = $('mods');
+  box.innerHTML = '';
+  if (!g) { box.innerHTML = '<p class="muted" style="margin-top:12px">No ready-made mods for this game. You can still add your own codes below.</p>'; return; }
+  let cat = null;
+  g.mods.forEach((m, i) => {
+    if (q && !(m.name + ' ' + m.category).toLowerCase().includes(q)) return;
+    if (m.category !== cat) {
+      cat = m.category;
+      const h = document.createElement('h2'); h.textContent = cat; box.appendChild(h);
+    }
+    const row = document.createElement('label'); row.className = 'mod';
+    const cb = document.createElement('input'); cb.type = 'checkbox';
+    cb.checked = !!m._on; cb.onchange = () => { m._on = cb.checked; };
+    const txt = document.createElement('span');
+    txt.textContent = m.name + ' ';
+    if (m.note) { const s = document.createElement('small'); s.textContent = '(' + m.note + ')'; txt.appendChild(s); }
+    if (m.required) { const s = document.createElement('span'); s.className = 'req'; s.textContent = ' needed by most other mods'; txt.appendChild(s); }
+    row.append(cb, txt); box.appendChild(row);
+  });
+}
+
+function customMods() {
+  const out = [];
+  let cur = null;
+  for (let line of $('custom').value.split('\n')) {
+    line = line.trim();
+    if (!line) continue;
+    if (line.startsWith('#')) { cur = { name: line.slice(1).trim() || 'Custom mod', codes: [] }; out.push(cur); continue; }
+    const m = line.replace(/^_L\s+/i, '').match(/^(0x[0-9a-f]{8})\s+(0x[0-9a-f]{8})$/i);
+    if (!m) throw new Error('Not a CWCheat line: ' + line);
+    if (!cur) { cur = { name: 'Custom mod', codes: [] }; out.push(cur); }
+    cur.codes.push(m[1] + ' ' + m[2]);
+  }
+  return out.filter(m => m.codes.length);
+}
+
+async function chooseFile(file) {
+  err.textContent = '';
   if (!/\.(iso|cso|pbp|elf|prx)$/i.test(file.name)) {
     err.textContent = 'That does not look like a PSP game file (.iso, .cso, .pbp).';
     return;
@@ -49,29 +165,77 @@ function start(file) {
     err.textContent = 'The page is not cross-origin isolated yet. Reload once and try again.';
     return;
   }
-  document.getElementById('picker').hidden = true;
-  document.getElementById('game').hidden = false;
+  gameFile = file;
+  try { modDb = await loadModDb(); } catch (e) { modDb = { games: {}, credits: [] }; }
+  let id = null;
+  try { id = await readGameId(file); } catch (e) {}
+
+  const sel = $('version');
+  sel.innerHTML = '';
+  for (const [gid, g] of Object.entries(modDb.games)) sel.add(new Option(`${g.name} (${g.id})`, gid));
+  sel.add(new Option('Other game / no ready-made mods', ''));
+  sel.value = id && modDb.games[id] ? id : '';
+  for (const g of Object.values(modDb.games)) g.mods.forEach(m => { m._on = m.required; });
+
+  $('gametitle').textContent = id && modDb.games[id] ? modDb.games[id].name : file.name;
+  $('gameinfo').textContent = id ? `Detected game ID ${id}.` :
+    'Could not read the game ID from this file. Pick your version below if it is listed.';
+  $('credit').textContent = modDb.credits.length ? 'Ready-made mods from: ' + modDb.credits.join('; ') : '';
+  renderMods();
+  $('picker').hidden = true;
+  $('modpanel').hidden = false;
+}
+
+function launch() {
+  const g = modDb.games[$('version').value];
+  let chosen;
+  try { chosen = (g ? g.mods.filter(m => m._on) : []).concat(customMods()); }
+  catch (e) { alert(e.message); return; }
+
+  $('modpanel').hidden = true;
+  $('game').hidden = false;
   window.EJS_player = '#game';
   window.EJS_core = 'psp';            // PPSSPP core
   window.EJS_threads = true;          // the PSP core requires threads
-  window.EJS_gameUrl = file;          // a File object: loaded locally, not fetched
-  window.EJS_gameName = file.name.replace(/\.[^.]+$/, '');
+  window.EJS_gameUrl = gameFile;      // a File object: loaded locally, not fetched
+  window.EJS_gameName = gameFile.name.replace(/\.[^.]+$/, '');
   window.EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/';
   window.EJS_startOnLoaded = true;
+  window.EJS_defaultOptions = { ppsspp_cheats: 'enabled' };
+  // Each mod is one cheat; codes are "0xADDR 0xVALUE" pairs joined with "+".
+  window.EJS_cheats = chosen.map(m => [m.name, m.codes.join('+')]);
+  window.EJS_onGameStart = () => {
+    const emu = window.EJS_emulator;
+    chosen.forEach(m => {
+      const i = emu.cheats.findIndex(c => c.desc === m.name && c.code === m.codes.join('+'));
+      if (i < 0) return;
+      emu.cheats[i].checked = true;
+      emu.cheatChanged(true, emu.cheats[i].code, i);
+    });
+    emu.updateCheatUI();
+    console.log(`Mods switched on: ${chosen.length}`);
+  };
   const s = document.createElement('script');
   s.src = window.EJS_pathtodata + 'loader.js';
   document.body.appendChild(s);
 }
 
-const input = document.getElementById('file');
-const drop = document.getElementById('drop');
-input.addEventListener('change', () => input.files[0] && start(input.files[0]));
+const input = $('file'), drop = $('drop');
+input.addEventListener('change', () => input.files[0] && chooseFile(input.files[0]));
 drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('over'); });
 drop.addEventListener('dragleave', () => drop.classList.remove('over'));
 drop.addEventListener('drop', e => {
   e.preventDefault(); drop.classList.remove('over');
-  if (e.dataTransfer.files[0]) start(e.dataTransfer.files[0]);
+  if (e.dataTransfer.files[0]) chooseFile(e.dataTransfer.files[0]);
 });
+$('version').addEventListener('change', renderMods);
+$('search').addEventListener('input', renderMods);
+$('none').addEventListener('click', () => {
+  const g = modDb.games[$('version').value];
+  if (g) g.mods.forEach(m => { m._on = false; });
+  renderMods();
+});
+$('go').addEventListener('click', launch);
 </script>
 </body>
 </html>
